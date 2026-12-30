@@ -1,14 +1,4 @@
 {
- "kvallsgatan/dk.jpg": "61718cb04611d0411341.jpg",
- "kvallsgatan/fi.jpg": "e94548b74b4123e8ebe9.jpg",
- "kvallsgatan/index.html": "96ed715a773390852671.html",
- "kvallsgatan/kvall.jpg": "f917a8fc3620963592a5.jpg",
- "kvallsgatan/no.jpg": "ef5c31b67bd41f53d71d.jpg",
- "kvallsgatan/paper-color.webp": "a8dd10205dbc0ccb7ec7.webp",
- "kvallsgatan/roll-l.webp": "9ced9a198536f3df75a1.webp",
- "kvallsgatan/roll-s.webp": "b9bf3bc820b11c4c8088.webp",
- "kvallsgatan/se.jpg": "59cf4e173eba8871b93b.jpg",
- "kvallsgatan/sheet.jpg": "029dd4cac9b2949364a5.jpg",
  "namnmusik/bg/desert.webp": "1070891dec85bde3c896.webp",
  "namnmusik/bg/grove.webp": "76d5829994a3d4326a50.webp",
  "namnmusik/bg/islands.webp": "d821c86ca4d7f72afc1f.webp",
@@ -21,5 +11,15 @@
  "namnmusik/fonts/vazirmatn-latin-ext-wght-normal.woff2": "45b3bcd20d6acb5236ac.woff2",
  "namnmusik/fonts/vazirmatn-latin-wght-normal.woff2": "454745aa779810cd493c.woff2",
  "namnmusik/index.html": "b52c0713453b6f5d404e.html",
- "namnmusik/names.json": "2607c260f40068d967c9.json"
+ "namnmusik/names.json": "2607c260f40068d967c9.json",
+ "kvallsgatan/dk.jpg": "61718cb04611d0411341.jpg",
+ "kvallsgatan/fi.jpg": "e94548b74b4123e8ebe9.jpg",
+ "kvallsgatan/index.html": "fcb327e7cacdeeb40bd8.html",
+ "kvallsgatan/kvall.jpg": "f917a8fc3620963592a5.jpg",
+ "kvallsgatan/no.jpg": "ef5c31b67bd41f53d71d.jpg",
+ "kvallsgatan/paper-color.webp": "a8dd10205dbc0ccb7ec7.webp",
+ "kvallsgatan/roll-l.webp": "9ced9a198536f3df75a1.webp",
+ "kvallsgatan/roll-s.webp": "b9bf3bc820b11c4c8088.webp",
+ "kvallsgatan/se.jpg": "59cf4e173eba8871b93b.jpg",
+ "kvallsgatan/sheet.jpg": "029dd4cac9b2949364a5.jpg"
 }
